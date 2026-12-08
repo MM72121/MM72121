@@ -115,7 +115,7 @@ I run my own **CasaOS home server** with an automated media pipeline and keep my
 
 ##  Outside the Code
 
--  Anime watcher 🍥
+-  Anime watcher 🍥 (Top 5: One Piece, Bleach, JJB, Naruto, JJK)
 -  PC builder: i7-13700K · RTX 5060 Ti 16GB · 32GB DDR5, running a dual-monitor setup 🔧
 -  Lifter (hence half my projects being gym-related) 🏋️
 
