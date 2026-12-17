@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.mengistumathias.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E31837&center=true&vCenter=true&width=600&lines=CS+%26+Business+%40+Northeastern+Khoury;Incoming+SWE+Intern+%40+State+Farm;Full-stack+dev;Ex-SWE+Co-op+%40+Audible+(Amazon)" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E31837&center=true&vCenter=true&width=600&lines=CS+%26+Business+%40+Northeastern+University;Incoming+SWE+Intern+%40+State+Farm;Full-stack+dev;Ex-SWE+Co-op+%40+Audible+(Amazon)" alt="Typing intro" />
   </a>
 </p>
 
